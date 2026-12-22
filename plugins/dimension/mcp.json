@@ -17,7 +17,7 @@
             ],
             "client": {
               "mode": "provided",
-              "clientId": "dimension-mcp-loopback",
+              "clientId": "dimension-mcp-chatgpt",
               "tokenEndpointAuthMethod": "none"
             }
           }
