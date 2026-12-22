@@ -1,0 +1,10 @@
+{
+  "name": "dimension",
+  "version": "1.0.0",
+  "description": "Work with your Dimension workspace from your AI assistant: find, create and update tasks, build spaces and stages, set fields and comment, as the signed-in user.",
+  "author": {
+    "name": "Dimension",
+    "url": "https://pmo.ashkarai.com"
+  },
+  "homepage": "https://pmo.ashkarai.com"
+}

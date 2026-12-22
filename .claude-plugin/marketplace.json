@@ -1,0 +1,16 @@
+{
+  "name": "dimension-marketplace",
+  "description": "Dimension integrations for AI tools",
+  "owner": {
+    "name": "Dimension",
+    "url": "https://pmo.ashkarai.com"
+  },
+  "plugins": [
+    {
+      "name": "dimension",
+      "description": "Work with your Dimension workspace from your AI assistant: find, create and update tasks, build spaces and stages, set fields and comment, as the signed-in user.",
+      "version": "1.0.0",
+      "source": "./plugins/dimension"
+    }
+  ]
+}

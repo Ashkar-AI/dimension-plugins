@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dimension": {
+      "type": "http",
+      "url": "https://pmo.ashkarai.com/mcp",
+      "oauth": {
+        "clientId": "dimension-mcp-loopback",
+        "scopes": "openid profile email"
+      }
+    }
+  }
+}

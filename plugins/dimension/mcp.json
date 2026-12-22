@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "dimension": {
+      "type": "streamable-http",
+      "url": "https://pmo.ashkarai.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://pmo.ashkarai.com/auth/realms/pmo/protocol/openid-connect/auth",
+            "tokenUrl": "https://pmo.ashkarai.com/auth/realms/pmo/protocol/openid-connect/token",
+            "baseScopes": [
+              "openid",
+              "profile",
+              "email"
+            ],
+            "client": {
+              "mode": "provided",
+              "clientId": "dimension-mcp-loopback",
+              "tokenEndpointAuthMethod": "none"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "dimension-marketplace",
+  "interface": {
+    "displayName": "Dimension"
+  },
+  "plugins": [
+    {
+      "name": "dimension",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dimension"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
